@@ -9,3 +9,4 @@
 **Graphical User Interface**
 
 * [Architecture](https://github.com/mitigation-controller/mitc/wiki/GUI-Architecture)
+* [Packaging and Compiling](
