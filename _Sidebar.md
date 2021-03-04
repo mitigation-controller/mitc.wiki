@@ -3,7 +3,7 @@
 * [Gap Analysis]
 
 **FAIR**
-* [Fair Checklist](https://github.com/mitigation-controller/mitc/wiki/FAIR:-FAIR-checklist)
+* [Fair Checklist](https://github.com/mitigation-controller/mitc/wiki/FAIR-checklist)
 * [Software Quality]
 * [Zenodo Registry]
 * [Badges]
