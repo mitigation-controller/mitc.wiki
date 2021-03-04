@@ -19,8 +19,6 @@ The figure below shows the general raodmap for this project. The number of weeks
 
 ![Kickoff-road-map](https://user-images.githubusercontent.com/15414938/109993581-bc781d00-7d0c-11eb-9d54-b1535ce290f2.png)
 
-## 
-
 ## Working Group
 DCC:
 * **Maurits Kok**: Research Software Engineer at the DCC. 
