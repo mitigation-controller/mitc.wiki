@@ -6,11 +6,6 @@ The ongoing research deals with the development of an automated risk-mitigation 
 
 The project has been granted support from the TU Delft Digital Competence Center (DCC) to a maximum of **340 hours**. In general, the support will be provided on two full days (16 hours) per week. 
 
-### Objectives
-1. Create a Graphical User Interface for the existing code base in MATLAB. The GUI will be principally used in education at the TU Delft.
-2. ~~Expand the project data capabilities of the code base.~~
-3. Implement FAIR principles and software development best practices.
-
 ## Roadmap
 **Start date: 19 October 2020**  
 **Projected end date: 12 April 2021**
