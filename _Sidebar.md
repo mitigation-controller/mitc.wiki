@@ -18,6 +18,6 @@
 * [Testing]
 
 **Git and GitHub**
-* [Branching method]
-* [Conflict resolution]
+* [Branching Method]
+* [Conflict Resolution]
 * [Resources]
