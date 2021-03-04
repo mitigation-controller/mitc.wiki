@@ -1,8 +1,6 @@
-# FAIR Software Checklist
-
 **FAIR: Findable, Accessable, Interoperable, Reusable.**
 
-## FAIR Software
+## FAIR Software Checklist
 
 - [x] Use a public accessible [repository](https://github.com/mitigation-controller/mitc) with version control.
 - [x] Use a [license](https://github.com/mitigation-controller/mitc/blob/main/LICENSE).
