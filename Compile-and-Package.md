@@ -1,6 +1,4 @@
-# Compiling and packaging
-
-## Creating a MATLAB package manually
+## Steps to package the application
 
 1. ~~Comment the line in the GUI code (`MitC_app.mlapp`) that reads: `path = addpath('bin','modules','plotting')`~~
 2. Change version number `MitC_app.mlapp` (in code and in message field)
