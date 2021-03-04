@@ -4,10 +4,10 @@
 
 ## FAIR Software
 
-- [x] Use a public accessible repository with version control.
-- [x] Use a license
+- [x] Use a public accessible [repository](https://github.com/mitigation-controller/mitc) with version control.
+- [x] Use a [license](https://github.com/mitigation-controller/mitc/blob/main/LICENSE).
 - [x] Register the code in a community [registry](https://zenodo.org/record/4507337#.YEE6cmj0mUk).
-- [x] Enable citation of the software.
+- [x] Enable [citation](https://github.com/mitigation-controller/mitc/blob/main/CITATION.cff) of the software.
 - [ ] Use a software quality checklist
 
 References: 
