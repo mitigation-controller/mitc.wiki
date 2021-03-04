@@ -9,7 +9,7 @@
 * [Badges]
 
 **MATLAB**
-* [Code structure](https://github.com/mitigation-controller/mitc/wiki/Code-structure)
+* [Code Structure](https://github.com/mitigation-controller/mitc/wiki/MATLAB:-Code-structure)
 * [API]
 * [Variable Naming]
 * [GUI Architecture](https://github.com/mitigation-controller/mitc/wiki/GUI:-Architecture)
