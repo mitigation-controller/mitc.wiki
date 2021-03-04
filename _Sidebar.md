@@ -1,6 +1,6 @@
 **Project details**
 
-* [Home](https://github.com/mitigation-controller/mitc/wiki)
+* [Project](https://github.com/mitigation-controller/mitc/wiki)
 
 **FAIR**
 
