@@ -4,7 +4,7 @@
 
 **FAIR**
 
-* [Fair checklist](https://github.com/mitigation-controller/mitc/wiki/FAIR-checklist)
+* [Fair Checklist](https://github.com/mitigation-controller/mitc/wiki/FAIR-checklist)
 
 **Graphical User Interface**
 
