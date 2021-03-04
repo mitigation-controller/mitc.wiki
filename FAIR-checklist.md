@@ -13,3 +13,4 @@
 References: 
 - https://fair-software.nl/
 - https://github.com/NLeSC/awesome-research-software-registries
+- https://citation-file-format.github.io/
