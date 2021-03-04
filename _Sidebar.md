@@ -1,6 +1,6 @@
 **Project details**
 * [MitC](https://github.com/mitigation-controller/mitc/wiki)
-* [Gap Analysis]
+* [Gap Analysis](https://github.com/mitigation-controller/mitc/wiki/Gap-Analysis)
 
 **FAIR**
 * [Fair Checklist](https://github.com/mitigation-controller/mitc/wiki/FAIR-checklist)
