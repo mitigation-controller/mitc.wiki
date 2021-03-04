@@ -1,0 +1,1 @@
+This page contains information about the structure of the code base.
