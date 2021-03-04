@@ -14,6 +14,7 @@
 * [Variable Naming]
 * [GUI Architecture](https://github.com/mitigation-controller/mitc/wiki/GUI:-Architecture)
 * [Packaging and Compiling](https://github.com/mitigation-controller/mitc/wiki/GUI:-compile-and-package)
+* [Create and Share Toolboxes]
 * [Testing]
 
 **Git and GitHub**
