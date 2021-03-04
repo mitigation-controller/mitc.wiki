@@ -2,11 +2,11 @@
 
 * [Home](https://github.com/mitigation-controller/mitc/wiki)
 
-**FAIR **
+**FAIR**
 
-* [Fair checklist]
+* [Fair checklist](https://github.com/mitigation-controller/mitc/wiki/FAIR-checklist)
 
 **Graphical User Interface**
 
-* [Architecture](https://github.com/mitigation-controller/mitc/wiki/GUI-Architecture)
-* [Packaging and Compiling](
+* [Architecture](https://github.com/mitigation-controller/mitc/wiki/GUI:-Architecture)
+* [Packaging and Compiling](https://github.com/mitigation-controller/mitc/wiki/GUI:-compile-and-package)
