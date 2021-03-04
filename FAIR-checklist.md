@@ -10,7 +10,7 @@
 - [x] Enable [citation](https://github.com/mitigation-controller/mitc/blob/main/CITATION.cff) of the software.
 - [ ] Use a software quality checklist
 
-References: 
+### References: 
 - https://fair-software.nl/
 - https://github.com/NLeSC/awesome-research-software-registries
 - https://citation-file-format.github.io/
