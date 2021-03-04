@@ -12,3 +12,4 @@
 - https://fair-software.nl/
 - https://github.com/NLeSC/awesome-research-software-registries
 - https://citation-file-format.github.io/
+- https://www.software.ac.uk/blog/2017-12-12-standard-format-citation-files
