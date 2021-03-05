@@ -9,11 +9,11 @@
 * [Badges]
 
 **MATLAB**
-* [Code Structure](https://github.com/mitigation-controller/mitc/wiki/MATLAB:-Code-structure)
+* [Code Structure](https://github.com/mitigation-controller/mitc/wiki/Code-structure)
 * [API]
 * [Project Data]
 * [Variable Naming]
-* [GUI Architecture](https://github.com/mitigation-controller/mitc/wiki/GUI:-Architecture)
+* [GUI Architecture](https://github.com/mitigation-controller/mitc/wiki/GUI Architecture)
 * [Packaging and Compiling](https://github.com/mitigation-controller/mitc/wiki/Compile-and-package)
 * [Create and Share Toolboxes]
 * [Testing](https://github.com/mitigation-controller/mitc/wiki/Testing)
