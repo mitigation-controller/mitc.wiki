@@ -7,8 +7,6 @@
 * **Integration test**: testing of a combination of individual units as a group.
 * **Regression test**: re-running all tests to ensure that the previously developed and tested code still performes after a code change.
 
-
-
 ## MitC tests
 
 - I have created a _/tests_ folder in the repository with a number of tests. The naming convention for writing a test for a particular MATLAB script is to prefix “test_” to the name of the script that is being tested. For example, a test for the file `draw_random_number.m` should be called `test_draw_random_number.m`. In general, Matlab will recognize any scripts that are prefixed or suffixed with the string “test” as tests.
@@ -18,7 +16,17 @@
 - Matlab also has a [framework](https://nl.mathworks.com/help/matlab/app-testing-framework.html) to test apps. I have created a first simple test for this, see `test_app.m`.
 
 ### Continuous Integration
-- I have created a Continuous Integration pipeline with Travis. This ensures that each time we push our local repo to GitHub, Travis will deploy a server to run and verify all the tests. I will check whether we can also do this with GitHub Actions.
+Continuous Integration is the practice of merging in small code changes frequently - rather than merging in a large change at the end of a development cycle. The goal is to build healthier software by developing and testing in smaller increments. I have created a Continuous Integration pipeline with Travis. As a continuous integration platform, Travis CI supports your development process by automatically building and testing code changes, providing immediate feedback on the success of the change. Travis CI can also automate other parts of the development process by managing deployments and notifications. The CI pipeline ensures that each time we push our local repository to GitHub, Travis will deploy a server to run and verify all the tests. I will check whether we can also do this with GitHub Actions.
+
+Travis requries a configuration file within the repository, called `.travis.yml`. It contains basic commands to instruct Travis to setup a MATLAB installation on a remote server and run all the tests:
+
+```yml
+language: matlab
+matlab:
+  - R2019a
+  - R2020b
+script: matlab -batch "addpath(genpath(pwd)); results = runtests('IncludeSubfolders',true); assertSuccess(results);"
+```
 
 ### References
 
