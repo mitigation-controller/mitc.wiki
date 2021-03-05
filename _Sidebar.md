@@ -1,6 +1,6 @@
 **Project details**
 * [MitC](https://github.com/mitigation-controller/mitc/wiki)
-* [Project Goals](https://github.com/mitigation-controller/mitc/wiki/Project-Goals)
+* [DCC Project Goals](https://github.com/mitigation-controller/mitc/wiki/Project-Goals)
 
 **FAIR**
 * [Fair Checklist](https://github.com/mitigation-controller/mitc/wiki/FAIR-checklist)
