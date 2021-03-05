@@ -18,7 +18,7 @@
 ### Continuous Integration
 Continuous Integration is the practice of merging in small code changes frequently - rather than merging in a large change at the end of a development cycle. The goal is to build healthier software by developing and testing in smaller increments. I have created a Continuous Integration pipeline with Travis. As a continuous integration platform, Travis CI supports your development process by automatically building and testing code changes, providing immediate feedback on the success of the change. Travis CI can also automate other parts of the development process by managing deployments and notifications. The CI pipeline ensures that each time we push our local repository to GitHub, Travis will deploy a server to run and verify all the tests. I will check whether we can also do this with GitHub Actions.
 
-Travis requries a configuration file within the repository, called `.travis.yml`. It contains basic commands to instruct Travis to setup a MATLAB installation on a remote server and run all the tests:
+Travis requries a configuration file within the root folder of the repository called `.travis.yml`. It contains basic commands to instruct Travis to setup a MATLAB installation on a remote server and run all the tests:
 
 ```yml
 language: matlab
