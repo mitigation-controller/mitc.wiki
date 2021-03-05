@@ -1,4 +1,4 @@
-This page contains information about the structure of the code base.
+This page contains information about the structure of the code base in the mitc directory.
 
 ```bash
 mitc
