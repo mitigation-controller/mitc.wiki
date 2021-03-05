@@ -27,6 +27,7 @@ matlab:
   - R2020b
 script: matlab -batch "addpath(genpath(pwd)); results = runtests('IncludeSubfolders',true); assertSuccess(results);"
 ```
+Travis will add a check/cross mark to the commit if the tests passed/failed.
 
 ### References
 
