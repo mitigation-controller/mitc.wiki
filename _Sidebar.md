@@ -13,7 +13,7 @@
 * [API]
 * [Project Data]
 * [Variable Naming]
-* [GUI Architecture](https://github.com/mitigation-controller/mitc/wiki/GUI Architecture)
+* [GUI Architecture](https://github.com/mitigation-controller/mitc/wiki/GUI-Architecture)
 * [Packaging and Compiling](https://github.com/mitigation-controller/mitc/wiki/Compile-and-package)
 * [Create and Share Toolboxes]
 * [Testing](https://github.com/mitigation-controller/mitc/wiki/Testing)
