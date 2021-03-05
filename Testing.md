@@ -3,7 +3,7 @@
 ## General Remarks
 
 ### Types of tests:
-* **Unit test**: testing of individual units of source code (functions, classes)
+* **Unit test**: testing of individual units of source code (scripts, functions, classes)
 * **Integration test**: testing of a combination of individual units as a group.
 * **Regression test**: re-running all test to ensure that the previously developed and tested code still performes after the code changes.
 
