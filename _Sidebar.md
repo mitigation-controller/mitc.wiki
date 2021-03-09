@@ -20,4 +20,5 @@
 **Git and GitHub**
 * [Branch Management](https://github.com/mitigation-controller/mitc/wiki/Branch-Management)
 * [Conflict Resolution](https://github.com/mitigation-controller/mitc/wiki/Conflict-Resolution)
-* [Resources](https://github.com/mitigation-controller/mitc/wiki/Resources)
+
+[**Resources**](https://github.com/mitigation-controller/mitc/wiki/Resources)
