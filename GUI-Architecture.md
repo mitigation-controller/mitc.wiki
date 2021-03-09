@@ -1,5 +1,9 @@
 The Graphical User Interface for MitC is created with the App Designer in MATLAB R2019a. However, in order to compare versions of the GUI with MatLab and make full use of version control, version R2020b is required [1,2].
 
+For a full overview of the MATLAB App Designer, please look at the official [documentation](https://nl.mathworks.com/help/matlab/app-designer.html).
+
+
+## MitC GUI
 ![GUI_screenshot_2](https://user-images.githubusercontent.com/15414938/110471728-c3bc7380-80dc-11eb-9483-3585ae643ed3.png)
 
 ### Parameters
