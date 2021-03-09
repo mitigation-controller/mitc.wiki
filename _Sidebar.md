@@ -19,6 +19,6 @@
 * [Testing](https://github.com/mitigation-controller/mitc/wiki/Testing)
 
 **Git and GitHub**
-* [Branching Method](https://github.com/mitigation-controller/mitc/wiki/Branching-Method)
+* [Branch Management](https://github.com/mitigation-controller/mitc/wiki/Branch-Management)
 * [Conflict Resolution]
 * [Resources]
