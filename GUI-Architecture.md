@@ -19,7 +19,7 @@ The Graphical User Interface for MitC is created with the App Designer in MATLAB
 
 ### Logging
 * **Message window:** Displays messages, warnings, and errors. 
-* **Lamp:** Displays the status of setting up the simulation. Green: ready to run the simulation. Orange: missing inputs. Red: error.
+* **Lamp:** Displays the status of the simulation setup. Green: ready to run the simulation. Orange: missing inputs. Red: error.
 
 
 ### References
