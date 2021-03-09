@@ -12,11 +12,14 @@ The Graphical User Interface for MitC is created with the App Designer in MATLAB
 ### Buttons
 * **Load project data:** Opens up a file browser to select a .xlsx project.  
 * **Select save folder:** Opens up a file browser to select the folder to store the simulation results. A timestamped folder will be created in the selected directory.  
-* **Run simulation:** 
-* **Documentation:** 
-* **Reset:** 
-* **Close:** 
+* **Run simulation:** Press to run the simulation and to disable all inputs. The button will remain disabled when the user hasn't selected any project data or a save directory.
+* **Documentation:** Link to the online user instruction on GitHub.
+* **Reset:** Resets the GUI.  
+* **Close:** Close the GUI.
 
+### Logging
+* **Message window:** Displays messages, warnings, and errors. 
+* **Lamp:** Displays the status of setting up the simulation. Green: ready to run the simulation. Orange: missing inputs. Red: error.
 
 
 ### References
