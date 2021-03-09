@@ -4,7 +4,7 @@
 
 **FAIR**
 * [Fair Checklist](https://github.com/mitigation-controller/mitc/wiki/FAIR-checklist)
-* [Software Quality]
+* [Software Quality](https://github.com/mitigation-controller/mitc/wiki/Software-Quality)
 * [Zenodo Registry](https://github.com/mitigation-controller/mitc/wiki/Zenodo-Registry)
 * [Badges]
 
