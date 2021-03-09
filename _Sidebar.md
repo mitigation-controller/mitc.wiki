@@ -19,6 +19,7 @@
 * [Testing](https://github.com/mitigation-controller/mitc/wiki/Testing)
 
 **Git and GitHub**
+* [Getting Started](https://github.com/mitigation-controller/mitc/wiki/Getting-Started)
 * [Branch Management](https://github.com/mitigation-controller/mitc/wiki/Branch-Management)
 * [Conflict Resolution](https://github.com/mitigation-controller/mitc/wiki/Conflict-Resolution)
 
