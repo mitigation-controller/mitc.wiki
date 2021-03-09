@@ -1,4 +1,10 @@
-This page contains information about the structure of the code base in the mitc directory.
+## Structure code base
+
+You can run the simulation through the script `mit_plan_modular.m` or with the GUI `MitC_app.mlapp`. Both scripts call the code present in the folder `/modules`. As a best practice when updating the code, make sure the code is functional with `mit_plan_modular.m` first, before updating the GUI.
+
+- `/modules` contains the separate modules called in the GUI
+- `/bin` contains helper functions
+- `/plotting` contains all scripts related to plotting
 
 ```bash
 mitc
