@@ -15,5 +15,5 @@ Branch management is an important consideration for working collaboratively with
 <img src="https://user-images.githubusercontent.com/15414938/110449882-f0639180-80c2-11eb-93a1-2688824c22cc.png" alt="git-model" width="500"/>
 
 ### References
-[1] https://www.atlassian.com/git/tutorials/using-branches.
+[1] https://www.atlassian.com/git/tutorials/using-branches   
 [2] https://nvie.com/posts/a-successful-git-branching-model/
