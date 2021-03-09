@@ -10,7 +10,6 @@
 
 **MATLAB**
 * [Code Structure](https://github.com/mitigation-controller/mitc/wiki/Code-structure)
-* [API]
 * [Project Data]
 * [Variable Names](https://github.com/mitigation-controller/mitc/wiki/Variable-Names)
 * [GUI Architecture](https://github.com/mitigation-controller/mitc/wiki/GUI-Architecture)
