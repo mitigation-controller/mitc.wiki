@@ -52,6 +52,6 @@ Columns:
 1. Project completion time for no-measure mitigation strategy
 1. Cost associated for no-measure mitigation strategy
 1. Delay
-1. Finish early
+1. Early completion
 
 
