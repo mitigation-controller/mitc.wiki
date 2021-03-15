@@ -8,12 +8,12 @@ The code exports three MATLAB variables: Config, Data, Results.
 |R    |  nRisks    |     |
 |p_r    | riskProbability     |     |
 |K     |nPaths      |     |
-|R_ij     |R_ij      |     |
-|E_ie     |E_ie      |     |
-|R_ii     |R_ii      |     |
-|P_ki     |nodesInPath      |     |
+|R_ij     |relActivitiesMitigations     |     |
+|E_ie     | relActivitiesRisks     |     |
+|R_ii     |relActivities      |     |
+|P_ki     |nodesInPath   |     |
 |A       | linkedActivites |    |
-|-     |U_is      |     |
+|U_is     |rel_ActivitiesUncertainties     |     |
 |d_i_total_all     | durationActivitiesTotal     |    |
 |d_i_noCorrelation_all     | durationActivitiesNoCorrelation     |  |
 |d_i_correlation_all     |durationActivitiesCorrelation      |     |
@@ -23,7 +23,7 @@ The code exports three MATLAB variables: Config, Data, Results.
 | d_r_all    |riskEventsDuration      |     |
 |c_j_all     |mitigationCost      |     |
 |T_orig     |T_orig      |     |
-|P_cr_0     | P_cr_0      |     |
+|P_cr_0     | initialCriticalPath      |     |
 
 
 
