@@ -1,4 +1,4 @@
-The code makes use of three MATLAB structures: Config, Data, Results.
+The code exports three MATLAB structures: Config, Data, Results.
 
 ### Data structure fields
 |Old variable name |New field name     |    Description   |
