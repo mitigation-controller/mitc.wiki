@@ -34,7 +34,7 @@ The code exports three MATLAB variables: Config, Data, Results.
 |     |nSimulations    |   Number of Monte Carlo runs |
 | -    |penalty      |  The daily penalty in case of project delay   |
 |  -   |incentive      |   The daily reward in case of early completion of the project  |
-|T_pl    |T_tar     |   the Planned  |
+|T_pl    |T_tar     |   The target duration of the project|
 |   |filename     |     |
 |    |savefolder    |     |
 
