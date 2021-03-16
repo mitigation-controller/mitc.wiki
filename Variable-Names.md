@@ -21,7 +21,7 @@ The code exports three MATLAB variables: Config, Data, Results.
 |R_ii     |relActivities      |   Relation matrix between activities  |
 |K     |nPaths      |   Total number of paths  |
 |P_ki     |nodesInPath   |   All paths of the project  |
-|A       | linkedActivites |    |
+|A       | linkedActivities |    |
 |T_orig     |T_orig      |   The original duration of the project considering the Most-Likely durations of activities  |
 |P_cr_0     | initialCriticalPath      |   The original critical path considering  the Most-Likely durations of activities |
 
