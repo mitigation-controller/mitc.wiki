@@ -3,6 +3,7 @@ The code exports three MATLAB variables: Config, Data, Results.
 ### Data structure fields
 |Old variable name |New field name     |    Description   |
 | :----:         | :----:     |   :---:          |
+|d_i_total_all     | durationActivitiesTotal     | Total durations of activities   |
 |N           |nActivities    |  Number of activities |
 |J     | nMitigations     |    Number of mitigation measures |
 |R    |  nRisks    |    Number of risk items|
@@ -14,7 +15,6 @@ The code exports three MATLAB variables: Config, Data, Results.
 |P_ki     |nodesInPath   |   All paths of the project  |
 |A       | linkedActivites |    |
 |U_is     |relActivitiesUncertainties     |   Relation matrix between activities and shared uncertainties  |
-|d_i_total_all     | durationActivitiesTotal     | Total durations of activities   |
 |d_i_noCorrelation_all     | durationActivitiesNoCorrelation     | Durations of activities excluding the correlated part |
 |d_i_correlation_all     |durationActivitiesCorrelation      |   The correlated part of activities' durations  |
 |d_s_all     |sharedUncertainties     |   Durations of shared uncertanties  |
