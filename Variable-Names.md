@@ -11,9 +11,8 @@ The code exports three MATLAB variables: Config, Data, Results.
 |d_i_correlation_all     |durationActivitiesCorrelation      |   The correlated part of activities' durations  |
 |d_i_noCorrelation_all     | durationActivitiesNoCorrelation     | Durations of activities excluding the correlated part |
 |d_r_all    |riskEventsDuration      |   Duration impact of risk r|
-|J     | nMitigations     |    Number of mitigation measures |
-|R    |  nRisks    |    Number of risk items|
 |p_r    | riskProbability     |   Probability of risk item r  |
+|R    |  nRisks    |    Number of risk items|
 |K     |nPaths      |   Total number of paths  |
 |R_ij     |relActivitiesMitigations     |    Relation matrix between activities and mitigation measures |
 |E_ie     | relActivitiesRisks     |   Relation matrix between activities and risk items|
@@ -21,6 +20,7 @@ The code exports three MATLAB variables: Config, Data, Results.
 |P_ki     |nodesInPath   |   All paths of the project  |
 |A       | linkedActivites |    |
 |m_j_all     |mitigatedDuration      |   Mitigation capacity of mitigation measure j  |
+|J     | nMitigations     |    Number of mitigation measures |
 |c_j_all     |mitigationCost      |    The cost of mitigation measure j |
 |T_orig     |T_orig      |   The original duration of the project considering the Most-Likely durations of activities  |
 |P_cr_0     | initialCriticalPath      |   The original critical path considering  the Most-Likely durations of activities |
