@@ -16,10 +16,10 @@ The code exports three MATLAB variables: Config, Data, Results.
 |m_j_all     |mitigatedDuration      |   Mitigation capacity of mitigation measure j  |
 |J     | nMitigations     |    Number of mitigation measures |
 |c_j_all     |mitigationCost      |    The cost of mitigation measure j |
-|K     |nPaths      |   Total number of paths  |
 |R_ij     |relActivitiesMitigations     |    Relation matrix between activities and mitigation measures |
 |E_ie     | relActivitiesRisks     |   Relation matrix between activities and risk items|
 |R_ii     |relActivities      |   Relation matrix between activities  |
+|K     |nPaths      |   Total number of paths  |
 |P_ki     |nodesInPath   |   All paths of the project  |
 |A       | linkedActivites |    |
 |T_orig     |T_orig      |   The original duration of the project considering the Most-Likely durations of activities  |
