@@ -6,11 +6,11 @@ The code exports three MATLAB variables: Config, Data, Results.
 |d_i_total_all     | durationActivitiesTotal     | Total durations of activities   |
 |N           |nActivities    |  Number of activities |
 |d_s_all     |sharedUncertainties     |   Durations of shared uncertanties  |
+|S     | nSharedUncertainties     |   Number of shared uncertainties  |
 |U_is     |relActivitiesUncertainties     |   Relation matrix between activities and shared uncertainties  |
 |d_i_correlation_all     |durationActivitiesCorrelation      |   The correlated part of activities' durations  |
 |d_i_noCorrelation_all     | durationActivitiesNoCorrelation     | Durations of activities excluding the correlated part |
 |d_r_all    |riskEventsDuration      |   Duration impact of risk r|
-|S     | nSharedUncertainties     |   Number of shared uncertainties  |
 |J     | nMitigations     |    Number of mitigation measures |
 |R    |  nRisks    |    Number of risk items|
 |p_r    | riskProbability     |   Probability of risk item r  |
