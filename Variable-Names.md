@@ -13,7 +13,7 @@ The code exports three MATLAB variables: Config, Data, Results.
 |R_ii     |relActivities      |   Relation matrix between activities  |
 |P_ki     |nodesInPath   |   All paths of the project  |
 |A       | linkedActivites |    |
-|U_is     |rel_ActivitiesUncertainties     |   Relation matrix between activities and shared uncertainties  |
+|U_is     |relActivitiesUncertainties     |   Relation matrix between activities and shared uncertainties  |
 |d_i_total_all     | durationActivitiesTotal     | Total durations of activities   |
 |d_i_noCorrelation_all     | durationActivitiesNoCorrelation     | Durations of activities excluding the correlated part |
 |d_i_correlation_all     |durationActivitiesCorrelation      |   The correlated part of activities' durations  |
@@ -34,7 +34,7 @@ The code exports three MATLAB variables: Config, Data, Results.
 |     |nSimulations    |   Number of Monte Carlo runs |
 | -    |penalty      |  The daily penalty in case of project delay   |
 |  -   |incentive      |   The daily reward in case of early completion of the project  |
-|T_pl    |T_tar     |   The target duration of the project|
+|T_pl    |T_target     |   The target duration of the project|
 |   |filename     |     |
 |    |savefolder    |     |
 
