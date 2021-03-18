@@ -1,1 +1,0 @@
-This page contains information about best practices in software development.
