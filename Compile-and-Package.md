@@ -15,3 +15,7 @@
 
 ## Steps to compile the application
 1. Start Application Compiler
+1. Select `MitC_app.mlapp` as the main file
+1. Set version number
+1. Set company to: "TU Delft"
+1. Set logo 
