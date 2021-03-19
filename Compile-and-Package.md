@@ -1,3 +1,5 @@
+Make sure to create a release branch for compiling and packing the application.
+
 ## Steps to package the application
 
 1. Change version number `MitC_app.mlapp` (in code and in message field)
