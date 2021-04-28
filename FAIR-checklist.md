@@ -6,7 +6,7 @@
 - [x] Use a [license](https://github.com/mitigation-controller/mitc/blob/main/LICENSE).
 - [x] Register the code in a community [registry](https://zenodo.org/record/4507337#.YEE6cmj0mUk) [2].
 - [x] Enable [citation](https://github.com/mitigation-controller/mitc/blob/main/CITATION.cff) of the software [3,4].
-- [x] Use a software quality checklist [5].
+- [x] Use a [software quality checklist](https://github.com/mitigation-controller/mitc/wiki/Software-Quality-Checklist) [5].
 
 ### References: 
 [1] https://fair-software.nl/  
