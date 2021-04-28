@@ -5,12 +5,12 @@ Branch management is an important consideration for working collaboratively with
 ## Workflow example
 **Aim:** implement new features into the code and release a new version.
 1. Development of the code takes place on the development (or dev) branch. When you want to work on a new feature or fix a bug, create a new feature branch from the development branch. 
-2. Work on the code on the feature branch
-3. Create a pull request on GitHub to merge the feature branch into the development branch.
-4. Repeat previous steps to implement more features. Best practice is to keep the pull request small; this makes it easy to review and limits the possibilty of generating conflicts.
-5. When ready make a new release, create a release branch from the development branch.
-6. On the release branch: compile and package the software, update documentation.
-7. Create pull request to merge the release branch with the main branch. 
+1. Work on the code on the feature branch
+1. Create a pull request on GitHub to merge the feature branch into the development branch.
+1. Repeat previous steps to implement more features. Best practice is to keep the pull request small; this makes it easy to review and limits the possibilty of generating conflicts.
+1. When ready make a new release, create a release branch from the development branch.
+1. On the release branch: compile and package the software, update documentation.
+1. Create pull request to merge the release branch with the main branch. Delete release branch after merge.
 
 <img src="https://user-images.githubusercontent.com/15414938/110449882-f0639180-80c2-11eb-93a1-2688824c22cc.png" alt="git-model" width="500"/>
 
