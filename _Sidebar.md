@@ -4,6 +4,7 @@
 
 **FAIR**
 * [Fair Checklist](https://github.com/mitigation-controller/mitc/wiki/FAIR-checklist)
+* [Software Quality Checklist](https://github.com/mitigation-controller/mitc/wiki/Software-Quality-Checklist)
 * [Zenodo Registry](https://github.com/mitigation-controller/mitc/wiki/Zenodo-Registry)
 
 **MATLAB**
