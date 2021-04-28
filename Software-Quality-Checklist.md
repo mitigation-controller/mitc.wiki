@@ -1,48 +1,48 @@
 General
 -------
 
--  [ ] Does the software have a descriptive name?
--  [ ] Is there a short high-level description of the software?
--  [ ] Is the purpose of the software clear?
--  [ ] Is the targeted audience of the software clear?
--  [ ] Does it (and its dependencies) use OSI approved licenses?
--  [ ] Is the software under version control?
--  [ ] Is there a website for the software?
--  [ ] Does the software have a release mechanism?
--  [ ] Is the software available in packaged format or only sources?
--  [ ] Are maintainer and development status clear, including contact information?
--  [ ] Are the requirements listed and up to date?
--  [ ] Is the interface responsive and accessible?
--  [ ] Is copyright and authorship clear?
--  [ ] Is there a contribution guide?
+-  [x] Does the software have a descriptive name?
+-  [x] Is there a short high-level description of the software?
+-  [x] Is the purpose of the software clear?
+-  [x] Is the targeted audience of the software clear?
+-  [x] Does it (and its dependencies) use OSI approved licenses?
+-  [x] Is the software under version control?
+-  [x] Is there a website for the software?
+-  [x] Does the software have a release mechanism?
+-  [x] Is the software available in packaged format or only sources?
+-  [x] Are maintainer and development status clear, including contact information?
+-  [x] Are the requirements listed and up to date?
+-  [x] Is the interface responsive and accessible?
+-  [x] Is copyright and authorship clear?
+-  [x] Is there a contribution guide?
 
 Documentation
 -------------
 
--  [ ] Is there an accessible getting started guide?
--  [ ] Is there an accessible user guide?
+-  [x] Is there an accessible getting started guide?
+-  [x] Is there an accessible user guide?
 -  [ ] Is there a full user documentation?
--  [ ] Does the user interface link to held references?
--  [ ] Are there examples, FAQs and tutorials?
--  [ ] Are known issues documented?
+-  [x] Does the user interface link to held references?
+-  [x] Are there examples, FAQs and tutorials?
+-  [x] Are known issues documented?
 
 Development
 -----------
 
--  [ ] Is the development setup documented?
--  [ ] Is the build mechanism documented?
+-  [x] Is the development setup documented?
+-  [x] Is the build mechanism documented?
 -  [ ] Does the build mechanism use a common single-command system (i.e. Maven)?
 -  [ ] Is the software API documented?
 -  [ ] Are all appropriate config options externalised and documented?
 -  [ ] Does the code allow internationalisation (i18n)?
--  [ ] Is the software localised (l10n)? English is mandatory.
--  [ ] Is there a test suite?
+-  [x] Is the software localised (l10n)? English is mandatory.
+-  [x] Is there a test suite?
 -  [ ] Is test coverage above 80%?
 
 Interoperability
 ----------------
 
--  [ ] Are file formats standard compliant and documented?
+-  [x] Are file formats standard compliant and documented?
 -  [ ] Is the API standard compliant?
 -  [ ] Does it provide a monitoring endpoint?
 -  [ ] Does it adhere to an interface style guide?
@@ -51,7 +51,7 @@ Interoperability
 Administration
 --------------
 
--  [ ] Are software requirements such as operating system, required libraries and dependencies specified including versions?
+-  [x] Are software requirements such as operating system, required libraries and dependencies specified including versions?
 -  [ ] Are hardware requirements for CPU, RAM, HDD, Network specified?
 -  [ ] Are there deployment instructions?
 -  [ ] Is there a comprehensive and fully documented example configuration?
