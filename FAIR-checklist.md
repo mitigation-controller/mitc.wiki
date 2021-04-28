@@ -12,5 +12,5 @@
 [1] https://fair-software.nl/  
 [2] https://github.com/NLeSC/awesome-research-software-registries  
 [3] https://citation-file-format.github.io/  
-[4] https://www.software.ac.uk/blog/2017-12-12-standard-format-citation-files
+[4] https://www.software.ac.uk/blog/2017-12-12-standard-format-citation-files  
 [5] https://github.com/eurise-network/technical-reference/blob/v0.1/quality/software-checklist.rst
