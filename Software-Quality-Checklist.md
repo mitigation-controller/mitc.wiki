@@ -39,7 +39,7 @@ Development
 -  [ ] Does the code allow internationalisation (i18n)?
 -  [ ] Is the software localised (l10n)? English is mandatory.
 -  [x] Is there a test suite?
--  [x] Is test coverage above 80%?
+-  [ ] Is test coverage above 80%?
 
 Interoperability
 ----------------
