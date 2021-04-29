@@ -37,9 +37,9 @@ Development
 -  [ ] Is the software API documented?
 -  [ ] Are all appropriate config options externalised and documented?
 -  [ ] Does the code allow internationalisation (i18n)?
--  [x] Is the software localised (l10n)? English is mandatory.
+-  [ ] Is the software localised (l10n)? English is mandatory.
 -  [x] Is there a test suite?
--  [ ] Is test coverage above 80%?
+-  [x] Is test coverage above 80%?
 
 Interoperability
 ----------------
