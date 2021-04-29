@@ -15,6 +15,7 @@ mitc
 |    
 |---bin
 |       allpaths.m
+|       calculate_no_correlation.m
 |       cost_cdfdist.m
 |       cost_pdfdist.m
 |       draw_random_numbers.m
@@ -26,6 +27,7 @@ mitc
 |       remove_missing.m
 |       remove_nan.m
 |       type_error.m
+|       unique_doubles_from_cell.m
 |       verify_fieldnames.m
 |       
 |---modules
