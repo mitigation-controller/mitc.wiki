@@ -19,7 +19,7 @@ The project has been granted support from the TU Delft Digital Competence Center
 **Start date: 19 October 2020**  
 **Projected end date: 29 April 2021**
 
-The figure below shows the general raodmap for this project. The number of weeks is indicative and will be adjusted depending on the project needs and availability of the working group.
+The figure below shows the general roadmap for this project. The number of weeks is indicative and will be adjusted depending on the project needs and availability of the working group.
 
 ![Kickoff-road-map](https://user-images.githubusercontent.com/15414938/109993581-bc781d00-7d0c-11eb-9d54-b1535ce290f2.png)
 
