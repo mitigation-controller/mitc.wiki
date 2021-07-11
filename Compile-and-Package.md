@@ -23,6 +23,7 @@ Make sure to create a release branch for compiling and packing the application.
 1. Set company to: "Technische Universiteit Delft"
 1. Set logo (icon next to name)
 1. Set splash screen to icon
+1. Add _"Mitigation Controller (MitC): an automated risk-mitigation tool for construction projects"_ as Summary
 1. Package app
 1. Rename the file `MyAppInstaller_web` to `MitC setup.exe` (in `for_redistribution` folder) 
 1. Move `MitC setup.exe` to the `installer` directory in the repo
