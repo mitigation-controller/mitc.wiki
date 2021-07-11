@@ -16,8 +16,15 @@ Make sure to create a release branch for compiling and packing the application.
 1. Test the package by installing and running it in Matlab (if you run the app while being in the directory containing the  `MitC_app.mlapp` file, an error occurs.)
 
 ## Steps to compile the application
-1. Start Application Compiler
-1. Select `MitC_app.mlapp` as the main file
+1. Start the App `Application Compiler` (can be installed via `Get More Apps`)
+1. Select `MitC_app` as the main file
+1. Change name to `MitC`
 1. Set version number
-1. Set company to: "TU Delft"
-1. Set logo 
+1. Set company to: "Technische Universiteit Delft"
+1. Set logo (icon next to name)
+1. Set splash screen to icon
+1. Package app
+1. Rename the file `MyAppInstaller_web` to `MitC setup.exe` (in `for_redistribution` folder) 
+1. Move `MitC setup.exe` to the `installer` directory in the repo
+1. Delete other compiled files
+1. Test the installer 
