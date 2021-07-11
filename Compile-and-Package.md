@@ -1,4 +1,4 @@
-Make sure to create a release branch for compiling and packing the application.
+**Important:** Make sure to create a release branch for compiling and packing the application.
 
 ## Steps to package the application
 
